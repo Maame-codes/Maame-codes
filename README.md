@@ -21,26 +21,6 @@ Passionate about bridging the gap between development and operations. I speciali
 #### Frontend & Design
 [![My Skills](https://skillicons.dev/icons?i=react,nodejs,html,css,sass,tailwind,id&theme=dark)](https://skillicons.dev)
 
----
-
-### Featured Projects
-*Feel free to explore my repositories for the full source code and documentation.*
-
-#### [Gemini-Mechanic](https://github.com/Maame-codes/gemini-mechanic)
-![status](https://img.shields.io/badge/status-Live-brightgreen?style=flat-square) ![AI](https://img.shields.io/badge/AI-LLM%20|%20Gemini-orange?style=flat-square) ![stack](https://img.shields.io/badge/stack-Python-blue?style=flat-square)
-* An AI-driven utility designed to streamline technical troubleshooting and system analysis using the Gemini API.
-* Focuses on providing intelligent, context-aware solutions for common developer environment issues.
-
-#### [Brent-Navigator](https://github.com/Maame-codes/brent-navigator)
-![status](https://img.shields.io/badge/status-Live-brightgreen?style=flat-square) ![stack](https://img.shields.io/badge/stack-React%20|%20JavaScript-blue?style=flat-square)
-* A localized navigation and resource-mapping application designed to improve community accessibility and information flow.
-* Features an intuitive UI to help users find essential services and navigate the local infrastructure efficiently.
-
-#### [Linux-compass](https://github.com/Maame-codes/linux-compass)
-![status](https://img.shields.io/badge/status-Live-brightgreen?style=flat-square) ![stack](https://img.shields.io/badge/stack-Python%20|%20GitHub%20CLI-blue?style=flat-square)
-* A terminal productivity tool engineered to automate Linux command discovery and documentation using the GitHub Copilot CLI.
-* Features automated study logging that synchronizes terminal sessions into structured Markdown files to track technical progress.
-* Developed with cross-platform compatibility for both Windows (PowerShell) and Linux environments.
 
 ---
 
